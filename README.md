@@ -41,13 +41,3 @@ Lowering the decision threshold to `0.243` lifts churn recall from **61.95% → 
 │   ├── generate_data.py
 │   └── train.py
 ├── tests/test_pipeline.py
-└── requirements.txt
-```
-
-## Quickstart
-
-```bash
-pip install -r requirements.txt
-python -m src.train
-python -m pytest -v
-```
